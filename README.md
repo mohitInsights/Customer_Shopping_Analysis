@@ -16,7 +16,7 @@
 - PostgreSQL: Data Extraction & Queries.
 - Power BI: Interactive Dashboard & KPI's.
 
-- ## 🎯 Outcomes
+## 🎯 Outcomes
 - Built **KPI dashboards** highlighting revenue, loyalty, and product performance.  
 - Designed **SQL queries** to answer business questions and validate insights.  
 - Used **Python scripts** for preprocessing and deeper analysis.
